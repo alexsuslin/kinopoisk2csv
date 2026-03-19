@@ -1,0 +1,11 @@
+.venv/
+.runtime-chrome/
+.chrome-profile/
+.chrome-test-profile/
+.selenium-cache/
+chromedriver/
+tmp*/
+test-output/
+__pycache__/
+*.pyc
+kinopoisk-*.csv
